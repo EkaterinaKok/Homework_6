@@ -85,8 +85,5 @@ public class Main {
             result = figure * count;
             System.out.println(figure + "*" + count + "=" + result);
         }
-
-
-
     }
 }
